@@ -2,7 +2,7 @@
 
 Turn any normal song into an immersive **3D**, **8D** or **16D** listening experience. Upload a song, pick an effect, and download the result. Put on headphones.
 
-HoloSound is the faster, cleaner successor to my earlier project **BeatMagic**. The whole audio engine now runs on the Java server, with no external audio tools to install, and a 2:47 song converts in roughly 20 seconds on a normal laptop.
+HoloSound is the faster, cleaner successor to my earlier project **BeatMagic**. The whole audio engine now runs on the Java server, with no external audio tools to install, and a 2:47 song converts in roughly 10 to 15 seconds on a normal laptop.
 
 > **Best heard with headphones.** The effects use binaural (per-ear) cues, which do not work on speakers.
 
