@@ -1,0 +1,29 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "DM Sans Variable", system-ui, sans-serif;
+  --color-ink: #0a0908;
+  --color-panel: #121110;
+  --color-cream: #f7f2ea;
+  --color-gold: #e3c590;
+  --color-ember: #b9773f;
+}
+
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+body { @apply bg-ink text-cream font-sans antialiased overflow-x-hidden; }
+audio { color-scheme: dark; }
+
+@utility wrap { @apply mx-auto w-full max-w-7xl px-5 sm:px-8; }
+@utility eyebrow { @apply text-xs sm:text-sm font-medium uppercase tracking-[0.25em] text-gold; }
+@utility heading { @apply mt-3 text-3xl sm:text-5xl font-light tracking-tight; }
+@utility card { @apply rounded-2xl border border-white/10 bg-panel/80 backdrop-blur-md; }
+@utility btn { @apply inline-flex items-center justify-center gap-2 rounded-full px-6 py-3 text-sm font-medium transition cursor-pointer disabled:opacity-40 disabled:cursor-not-allowed focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-gold; }
+@utility btn-light { @apply btn bg-cream text-ink hover:bg-gold; }
+@utility btn-line { @apply btn border border-white/25 hover:border-gold hover:text-gold; }
+
+.float { animation: float 7s ease-in-out infinite; }
+@keyframes float { 50% { transform: translateY(-12px); } }
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .float { animation: none; }
+}

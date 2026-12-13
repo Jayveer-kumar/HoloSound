@@ -1,0 +1,5 @@
+##### HoloSound #####
+holosound-data/
+models/*.onnx
+.DS_Store
+Thumbs.db
