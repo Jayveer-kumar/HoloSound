@@ -1,0 +1,18 @@
+target/
+bin/
+.git
+.idea
+.vscode
+.settings
+.classpath
+.project
+# secrets and big/local files must never go into an image
+src/main/resources/application.properties
+src/main/resources/application-*.properties
+*.env
+.env
+holosound-data/
+models/
+*.wav
+*.m4a
+*.mp3

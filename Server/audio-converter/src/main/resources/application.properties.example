@@ -1,0 +1,59 @@
+# Application Name
+spring.application.name=audio-converter
+
+# Hibernate Configuration
+spring.jpa.hibernate.ddl-auto=update
+spring.jpa.show-sql=true
+spring.jpa.properties.hibernate.format_sql=true
+
+# MySQL Database Configuration
+spring.datasource.url=jdbc:mysql://localhost:3306/holosound_db?createDatabaseIfNotExist=true&serverTimeZone=UTC
+spring.datasource.username=root
+spring.datasource.password=YOUR_SQL_PASSWORD
+spring.jpa.open-in-view=false
+
+# MySQL Driver 
+spring.datasource.driver-class-name=com.mysql.cj.jdbc.Driver
+
+# Multipart File Upload Configuration
+spring.servlet.multipart.enabled=true
+spring.servlet.multipart.max-file-size=100MB
+spring.servlet.multipart.max-request-size=110MB
+
+# ==== Actuator : only health is exposed ====
+management.endpoints.web.exposure.include=health
+
+# ==== HoloSound ====
+# Where uploads (deleted right after conversion) and results are kept
+holosound.storage-dir=./holosound-data
+
+# Real voice/instrument separation for 16D. Without this file uses a LOW-QUALITY fallback.
+holosound.model-path=models/htdemucs.onnx
+
+# True = refuse to start if the model is missing (use in production)
+holosound.require-model=false
+
+# 0 = use all CPU cores for the AI model
+holosound.onnx-threads=0
+
+# wav (loassless , default , always works) or m4a (AAC 256 kbps, ~10x smaller)
+holosound.output-format=wav
+
+# Songs converted at the same time. Keep 1 unless you have lots of RAM.
+holosound.workers=1
+
+# Waiting + running jobs allowed before new uploads get HTTP 429
+holosound.max-queue=10
+
+# Longest song accepted . Memory use grows with length (16D : ~1 GB per 4 minutes), so keep -Xmx in mind.
+holosound.max-duration-minutes=8
+
+# Finished songs are deleted after this many hours
+holosound.retention-hours=6
+
+
+
+
+
+# # Audio Storage Directory
+# app.audio.storage-dir=./storage/audio
