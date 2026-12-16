@@ -7,6 +7,7 @@ import Modes from './components/Modes'
 import HowItWorks from './components/HowItWorks'
 import Faq from './components/Faq'
 import Footer from './components/Footer'
+import HoloHero from './components/HoloHero'
 
 export default function App() {
   const [mode, setMode] = useState('8d')
@@ -14,7 +15,8 @@ export default function App() {
     <>
       <Navbar />
       <main>
-        <Hero />
+        {/* <Hero /> */}
+        <HoloHero  />
         <FeatureBar />
         <Converter mode={mode} setMode={setMode} />
         <Modes onSelect={setMode} />
