@@ -4,6 +4,7 @@ import UploadBox from './UploadBox'
 import ModeSelector from './ModeSelector'
 import useSpatialPreview from '../hooks/useSpatialPreview'
 import { API_URL, convertSong } from '../services/api'
+import BuyMeCoffee from './BuyMeCoffee'
 
 const MAX_SIZE = 25 * 1024 * 1024
 
@@ -85,6 +86,7 @@ export default function Converter({ mode, setMode }) {
           <div className="space-y-3 border-t border-white/10 pt-5">
             <audio src={output} controls className="w-full" />
             <a href={output} download className="btn-line w-full"><Download size={18} /> Download</a>
+            <BuyMeCoffee />
           </div>
         )}
       </div>
